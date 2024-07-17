@@ -30,12 +30,14 @@ Download the tool using git clone command using CLI.
 ![Screenshot at 2024-07-15 05-13-08](https://github.com/user-attachments/assets/b4dd0c6c-bcbf-444b-aa0a-4029e9a2f682)
 
     Send the request to intruder
+![Screenshot at 2024-07-17 00-42-47](https://github.com/user-attachments/assets/8adee6a2-3e1e-4b19-b079-a88bd658859d)
 
 
 
 
 click on the payload option at the top:
 
+![Screenshot at 2024-07-17 00-48-19](https://github.com/user-attachments/assets/950b0261-88b9-4c8d-9a1c-05eed3512f41)
 
 
 In the payload settings using load option and select payload from the files:
@@ -49,7 +51,8 @@ Uploading payloadupload.png…
 
 After uploading click the start attack on the top right corner:
 
-injection
+![Screenshot at 2024-07-17 00-49-25](https://github.com/user-attachments/assets/aade09d4-e581-42c6-8b6c-a03ca00bfb55)
+
 
 It started injecting the payload.
 
