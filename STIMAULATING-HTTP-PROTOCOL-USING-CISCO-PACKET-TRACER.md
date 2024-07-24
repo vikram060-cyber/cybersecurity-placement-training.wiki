@@ -15,7 +15,10 @@ open cisco packet tracer and bulit simple model of http protocol stimaulation:
 ![Screenshot 2024-07-23 103124](https://github.com/user-attachments/assets/b29beffb-9b1a-4bad-a0a7-0fda4807ee94)
 #After upload and save a file:
 ![Screenshot 2024-07-23 101440](https://github.com/user-attachments/assets/891dae4d-2418-41b9-aa5c-33a562c654dd)
+
+
 #Now open any one of the PC in the http stimaulation:
 #After that go to Desktop and Enter ip of the system:
+
 ![Screenshot 2024-07-23 102117](https://github.com/user-attachments/assets/8d246be9-3407-4a12-ac1c-1fee10ebd8bb)
 
