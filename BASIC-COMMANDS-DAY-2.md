@@ -83,5 +83,21 @@ file permissions commands:
     r - The directory’s contents can be shown.
 
     w - The directory’s contents can be altered.
-
     x - executable file.
+#NMAP TOOLS: 
+                          
+                        Nmap (“Network Mapper”) is an open source tool for network exploration and security auditing. It was designed to rapidly scan large networks, although it works fine against single hosts. 
+ 
+AGGRESSIVE SCANNING: 
+ 
+The -A option in nmap (Network Mapper) is used to enable a set of advanced and aggressive scanning options to get more detailed information about the target. Specifically, nmap -A 
+
+![Screenshot at 2024-07-19 00-50-18](https://github.com/user-attachments/assets/cddc1bb1-e398-4a5f-92f0-f523eb3826f5)
+
+OS DETECTION: 
+ 
+The -O option in nmap is used to enable OS detection, which attempts to determine the operating system running on the target device
+
+   
+![Screenshot at 2024-07-19 00-51-23](https://github.com/user-attachments/assets/1e4e38cf-e93b-46da-b8e4-42198609ace0)
+
