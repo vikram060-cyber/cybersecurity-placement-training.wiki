@@ -1,4 +1,4 @@
-#PASSWORD CRACKING USING CRUNCH TOOL:
+#USING CRUNCH TOOL TO CREATE WORDLIST:
 
 Install crunch tool in terminal use command "apt install crunch":
 ![Screenshot at 2024-07-27 00-51-16](https://github.com/user-attachments/assets/bdbea31a-cb17-48e9-95e1-c9f770306478)
