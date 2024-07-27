@@ -1,6 +1,6 @@
-#STIMAULATING OF DHCP SERVER USING CISCO PACKET TRACER :
+#STIMULATING OF DHCP SERVER USING CISCO PACKET TRACER :
 
-Open cisco packet tracer and bulit simple model of stimaulation:
+Open cisco packet tracer and bulit simple model of stimulation:
 
 ![Screenshot 2024-07-25 095824](https://github.com/user-attachments/assets/21f3bfb2-e02c-4be2-a0a6-267e4b94c26a)
 
