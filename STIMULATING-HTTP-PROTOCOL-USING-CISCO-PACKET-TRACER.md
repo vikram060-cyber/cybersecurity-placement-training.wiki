@@ -1,6 +1,6 @@
-# STIMAULATING HTTP PROTOCOL USING CISCO PACKET TRACER :
+# STIMULATING HTTP PROTOCOL USING CISCO PACKET TRACER :
       
-open cisco packet tracer and bulit simple model of http protocol stimaulation:
+open cisco packet tracer and bulit simple model of http protocol stimulation:
 ![Screenshot 2024-07-23 102803](https://github.com/user-attachments/assets/7f845a72-915e-4cbd-9015-70f84599ed90)
 #select the server in the given flow chat:
 #apply the random IP address and save the IP address:
@@ -17,7 +17,7 @@ open cisco packet tracer and bulit simple model of http protocol stimaulation:
 ![Screenshot 2024-07-23 101440](https://github.com/user-attachments/assets/891dae4d-2418-41b9-aa5c-33a562c654dd)
 
 
-#Now open any one of the PC in the http stimaulation:
+#Now open any one of the PC in the http stimulation:
 #After that go to Desktop and Enter ip of the system:
 
 ![Screenshot 2024-07-23 102117](https://github.com/user-attachments/assets/8d246be9-3407-4a12-ac1c-1fee10ebd8bb)
