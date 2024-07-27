@@ -1,6 +1,6 @@
-# STIMAULATING DNS SERVER USING CISCO PACKET TRACER
+# STIMULATING DNS SERVER USING CISCO PACKET TRACER
 
-#open cisco packet tracer and bulit simple model of DNS server stimaulation:
+#open cisco packet tracer and bulit simple model of DNS server stimulation:
 
 ![Screenshot 2024-07-24 094818](https://github.com/user-attachments/assets/0315e047-b44e-4db7-8542-dac924bcc4b0)
 
@@ -25,6 +25,6 @@ ON the DNS server >Enter url name and Enter the ip address and save it:
 
 ![Screenshot 2024-07-24 095930](https://github.com/user-attachments/assets/18647a91-6540-468b-a86b-4f90af39fc38)
 
-#Now open the PC0 in the DNS server stimaulation: #After that go to Desktop and Enterthe url of website :
+#Now open the PC0 in the DNS server stimulation: #After that go to Desktop and Enterthe url of website :
 
 ![Screenshot 2024-07-24 100112](https://github.com/user-attachments/assets/26336f6e-621f-4954-89fe-4d218ed14b12)
