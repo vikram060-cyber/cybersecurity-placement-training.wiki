@@ -35,6 +35,11 @@ CAM Image file store in camphish file:
 
 ![Screenshot 2024-08-12 180751](https://github.com/user-attachments/assets/ff3f0ba7-6c59-4560-b7f9-3270c2efae2a)
 
+NOW ANOTHER WAY
+open the camphish tool and now using ngrok after that same step follow above:
+
+
+![Screenshot 2024-08-13 104828](https://github.com/user-attachments/assets/869ee4be-b3f9-4853-ba4d-b41a21259a5d)
 
 
 
